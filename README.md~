@@ -1,0 +1,16 @@
+# Smart City Java Project
+
+This is a Java-based Smart City project that demonstrates:
+
+- Database connectivity with MSSQL
+- Management of Hospitals, Hotels, Restaurants, Places, and Transport
+- A basic Java GUI application for Smart City services
+
+## How to run
+
+1. Open the project in your IDE (e.g., Eclipse, IntelliJ)
+2. Make sure the `mssql-jdbc` driver is included
+3. Run `SmartCityApp.java`
+
+## Author
+Chirag Varshney
